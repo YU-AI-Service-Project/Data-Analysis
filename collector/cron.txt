@@ -1,0 +1,2 @@
+*/5 * * * * cd $HOME/ev_collector && /usr/bin/python3 collector.py status >> cron.log 2>&1
+7 * * * * cd $HOME/ev_collector && /usr/bin/python3 collector.py info >> cron.log 2>&1
